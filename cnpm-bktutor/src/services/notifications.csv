@@ -1,0 +1,9 @@
+notifid,userid,message,type,date,read
+1,1,Điểm bài tập lớn đã được cập nhật,info,2025-11-25,false
+2,1,Ra mắt bài tập lớp PPL 5,info,2025-11-26,false
+3,1,Thông báo sập server vào ngày 28/11/2025,info,2025-11-27,false
+57d307e2-781b-4dd6-ab26-f455dffe0f33,3,Bạn đã đăng ký buổi học 'Tâm sự về điểm thi giữa kỳ (H6-309)',info,2025-12-05 18:25:34,false
+8ba2b522-0e51-49c5-9421-b707e216bf25,3,Bạn đã đăng ký buổi học 'Câu lạc bộ Tiếng Anh',info,2025-12-05 18:38:21,false
+e039a0f2-4611-4069-8a23-d699651ecc22,3,Bạn đã hủy đăng ký buổi học 'Tâm sự về điểm thi giữa kỳ (H6-309)',info,2025-12-07 12:57:20,false
+0cfe7078-3eb4-4950-9484-ffebd8217aaa,3,Bạn đã đăng ký buổi học 'Ôn tập chương 1',info,2025-12-07 12:57:25,false
+8e30a133-9642-4835-938b-09f42e22979b,3,Bạn đã đăng ký buổi học 'Hội thảo AI',info,2025-12-07 13:04:22,false
